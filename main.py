@@ -11,6 +11,7 @@ print(api_key)
 @app.post("/completion")
 def responsegetter(messages):
     res=completion(model="groq/llama-3.1-8b-instant",messages=[{"role":"system","content":"you are an ai assistant be polite"},{"role":"user","content":messages}],api_key=api_key)
+    print(res)
     return(res)
 
 
